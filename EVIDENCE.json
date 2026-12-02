@@ -1,0 +1,8 @@
+{
+  "prepared": "2026-12-02",
+  "basis": "Local project files inspected in this session and preceding reviews",
+  "claims": "A source review on 2 December 2026 parsed 97 Python sources and executed 12 selected unit/simulation scripts, recording 176 passing checks. The review reproduced two measurement issues involving sampling-interval validity and transient power-limit detection. No physical benchmark, hardware tuning, or safety certification was performed during that review.",
+  "limits": "Hardware control is platform-specific. Model estimates and synthetic-plant results are distinct from measured performance gains. The identified measurement findings were documented rather than patched in that review.",
+  "implementation_included": false,
+  "repository_visibility_changed": false
+}

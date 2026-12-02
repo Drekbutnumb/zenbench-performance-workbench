@@ -1,0 +1,16 @@
+app/
+tools/
+tests/
+local/
+node_modules/
+.env
+*.py
+*.sh
+*.img
+*.bin
+*.ko
+*.apk
+*.deb
+*.zip
+*.tgz
+*.log
